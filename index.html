@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digi Wash - Professional cleaning and washing services powered by technology and trained experts. Bike wash, car wash, house cleaning, and more.">
+    <meta name="keywords" content="Digi Wash, cleaning services, car wash, bike wash, house cleaning, pressure washing, commercial cleaning">
+    <meta name="author" content="Digi Wash">
+    <title>Digi Wash | Digi Cleaning. Digi Living.</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230B132B'/%3E%3Cpath d='M16 6c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9zm0 14c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z' fill='%2300AEEF'/%3E%3Cpath d='M16 10c-1.1 0-2 .9-2 2h4c0-1.1-.9-2-2-2z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230B132B'/%3E%3Cpath d='M16 6c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9zm0 14c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z' fill='%2300AEEF'/%3E%3Cpath d='M16 10c-1.1 0-2 .9-2 2h4c0-1.1-.9-2-2-2z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:title" content="Digi Wash | Digi Cleaning. Digi Living.">
+    <meta property="og:description" content="Professional washing and cleaning services powered by technology and trained experts. Premium cleaning solutions for your home and business.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://digiwash.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1200&q=80">
+    <meta property="og:site_name" content="Digi Wash">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Digi Wash | Digi Cleaning. Digi Living.">
+    <meta name="twitter:description" content="Professional washing and cleaning services powered by technology and trained experts.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1200&q=80">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0B132B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Preload Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Lightbox2 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== FULL-PAGE VIDEO BACKGROUND ==================== -->
+    <div class="site-video-wrapper" id="siteVideoWrapper">
+        <video muted loop playsinline class="site-video" id="siteVideo" poster="">
+            <source src="video/koi-background.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="site-overlay"></div>
+
+    <!-- Koi fish floating accent -->
+    <div class="koi-overlay-element">
+        <i class="fas fa-fish"></i>
+    </div>
+
+    <!-- ==================== LOADER ==================== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-droplet"></i>
+                <span>Digi Wash</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-droplet"></i>
+                <span>Digi<span class="text-primary">Wash</span></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-robot"></i>
+                <span>Powered by Technology &amp; Trained Professionals</span>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+                Digi Cleaning.<br>
+                <span class="gradient-text">Digi Living.</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="600">
+                Professional washing and cleaning services powered by technology and trained experts.
+                Experience the future of clean with Digi Wash.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-calendar-check"></i>
+                    Book Service
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-file-invoice"></i>
+                    Get Free Quote
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="1000">
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="5000">0</span>
+                    <span class="hero-stat-label">Services Done</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="2500">0</span>
+                    <span class="hero-stat-label">Happy Clients</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="50">0</span>
+                    <span class="hero-stat-label">Corporate Clients</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="99">0</span>
+                    <span class="hero-stat-label">Satisfaction %</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Premium Cleaning Solutions</h2>
+                <p class="section-desc">Comprehensive cleaning services tailored for every need — from vehicles to buildings, powered by modern equipment and trained professionals.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="images/bike-wash.jpg" alt="Professional Bike Wash Service" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <h3>Bike Wash</h3>
+                        <p>Professional hand wash and detailing for motorcycles and scooters using eco-friendly products.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80" alt="Luxury Car Wash Service" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Car Wash</h3>
+                        <p>Complete exterior and interior cleaning with premium wax finish and protective treatment.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="House Pressure Washing" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>House Cleaning</h3>
+                        <p>Deep exterior and interior home cleaning with advanced pressure washing technology.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="images/pressure-wash.jpg" alt="Pressure Washing Service" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3>Pressure Washing</h3>
+                        <p>High-pressure cleaning for driveways, patios, decks, and exterior surfaces with professional-grade equipment.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="images/commercial-building.jpg" alt="Commercial Building Cleaning" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Commercial Building</h3>
+                        <p>Full-scale commercial building cleaning with industrial-grade equipment and trained teams.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="images/glass-cleaning.webp" alt="Glass Cleaning Service" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-window-maximize"></i>
+                        </div>
+                        <h3>Glass Cleaning</h3>
+                        <p>Streak-free professional glass cleaning for windows, facades, and glass structures using premium tools.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="images/water-tank.jpg" alt="Water Tank Cleaning" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Water Tank Cleaning</h3>
+                        <p>Thorough water tank cleaning and disinfection ensuring safe, clean water for your home or business.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="images/solar-panel.jpg" alt="Solar Panel Cleaning" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3>Solar Panel Cleaning</h3>
+                        <p>Professional solar panel cleaning to maximize energy efficiency with specialized deionized water systems.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="images/industrial-cleaning.jpg" alt="Industrial Cleaning Services" loading="lazy">
+                        <div class="service-overlay">
+                            <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Industrial Cleaning</h3>
+                        <p>Comprehensive industrial cleaning solutions for factories, warehouses, and large-scale facilities.</p>
+                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="section why-us" id="why-us">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Why Digi Wash</span>
+                <h2 class="section-title">Built Different. Built Better.</h2>
+                <p class="section-desc">We combine technology, training, and eco-friendly practices to deliver a cleaning experience that's in a class of its own.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Trained Professionals</h3>
+                    <p>Every team member undergoes rigorous training in modern cleaning techniques, safety protocols, and customer service excellence.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Minimal Labour Dependency</h3>
+                    <p>Our tech-driven approach and modern equipment mean fewer hands, faster results, and consistent quality every time.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="why-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Eco-Friendly Cleaning</h3>
+                    <p>We use biodegradable, non-toxic cleaning products that are safe for your family, pets, and the environment.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Modern Equipment</h3>
+                    <p>Industrial-grade, German-engineered cleaning equipment that delivers deeper clean in less time with superior results.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden charges, no surprises. What you see is what you pay — with detailed invoices for every service.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="why-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>On-Time Service</h3>
+                    <p>Punctuality is our policy. We arrive on schedule and complete within the promised timeframe, every single time.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Digital Booking</h3>
+                    <p>Book, reschedule, and manage all your services through our intuitive digital platform — available 24/7.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Commercial Expertise</h3>
+                    <p>Specialized teams for large-scale commercial projects with industry-specific certifications and insurance coverage.</p>
+                </div>
+            </div>
+
+            <!-- Counter Section -->
+            <div class="counter-row" data-aos="fade-up">
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <span class="counter-number" data-count="5000">0</span>
+                    <span class="counter-label">Services Completed</span>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <span class="counter-number" data-count="2500">0</span>
+                    <span class="counter-label">Happy Customers</span>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <span class="counter-number" data-count="50">0</span>
+                    <span class="counter-label">Corporate Clients</span>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="counter-number" data-count="99">0</span>
+                    <span class="counter-label">Satisfaction %</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BEFORE & AFTER ==================== -->
+    <section class="section before-after" id="before-after">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Before & After</span>
+                <h2 class="section-title">See the Transformation</h2>
+                <p class="section-desc">Witness the dramatic difference Digi Wash makes — from dirty and dull to sparkling clean and refreshed.</p>
+            </div>
+
+            <div class="ba-grid">
+                <div class="ba-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="ba-title">Car Wash</h3>
+                    <div class="ba-slider">
+                        <div class="ba-slider-wrapper">
+                            <img src="images/car-after.png" alt="Dirty car before wash" class="ba-before">
+                            <img src="images/car-before.png" alt="Clean car after wash" class="ba-after">
+                            <div class="ba-handle">
+                                <i class="fas fa-arrows-left-right"></i>
+                            </div>
+                            <div class="ba-label ba-label-before">Before</div>
+                            <div class="ba-label ba-label-after">After</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ba-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="ba-title">Bike Wash</h3>
+                    <div class="ba-slider">
+                        <div class="ba-slider-wrapper">
+                            <img src="images/bike-after.png" alt="Dirty bike before wash" class="ba-before">
+                            <img src="images/bike-before.png" alt="Clean bike after wash" class="ba-after">
+                            <div class="ba-handle">
+                                <i class="fas fa-arrows-left-right"></i>
+                            </div>
+                            <div class="ba-label ba-label-before">Before</div>
+                            <div class="ba-label ba-label-after">After</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ba-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="ba-title">Building Cleaning</h3>
+                    <div class="ba-slider">
+                        <div class="ba-slider-wrapper">
+                            <img src="images/building-after.png" alt="Dirty building before" class="ba-before">
+                            <img src="images/building-before.png" alt="Clean building after" class="ba-after">
+                            <div class="ba-handle">
+                                <i class="fas fa-arrows-left-right"></i>
+                            </div>
+                            <div class="ba-label ba-label-before">Before</div>
+                            <div class="ba-label ba-label-after">After</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROCESS SECTION ==================== -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Simple 5-Step Process</h2>
+                <p class="section-desc">From booking to sparkling clean — our streamlined process makes getting premium cleaning effortless.</p>
+            </div>
+
+            <div class="process-timeline" data-aos="fade-up">
+                <div class="process-line"></div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="process-number">01</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3>Book Service</h3>
+                        <p>Schedule your service online or via our app in under 2 minutes. Choose your service, date, and time.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-number">02</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        <h3>Schedule Visit</h3>
+                        <p>We confirm your appointment and send a trained professional team to your location at the scheduled time.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="process-number">03</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h3>Professional Cleaning</h3>
+                        <p>Our team performs the cleaning using modern equipment, eco-friendly products, and proven techniques.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="process-number">04</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3>Quality Inspection</h3>
+                        <p>Every job goes through a rigorous quality check to ensure it meets our premium standards before sign-off.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="500">
+                    <div class="process-number">05</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h3>Customer Satisfaction</h3>
+                        <p>We don't consider it done until you're completely satisfied. Your feedback helps us improve every day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING SECTION ==================== -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Pricing Plans</span>
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-desc">Choose the perfect plan for your needs. No hidden fees, no surprises — just premium cleaning at fair prices.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Basic</h3>
+                        <p class="pricing-detail">Perfect for quick cleans</p>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">49</span>
+                            <span class="price-period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Bike Wash or Small Car</li>
+                        <li><i class="fas fa-check"></i> Exterior Wash Only</li>
+                        <li><i class="fas fa-check"></i> Eco-Friendly Products</li>
+                        <li><i class="fas fa-check"></i> Basic Drying</li>
+                        <li><i class="fas fa-times"></i> Interior Cleaning</li>
+                        <li><i class="fas fa-times"></i> Premium Wax</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-btn">Book Now</a>
+                </div>
+
+                <div class="pricing-card pricing-featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Standard</h3>
+                        <p class="pricing-detail">Our most popular plan</p>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">99</span>
+                            <span class="price-period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Car Wash or Bike Wash</li>
+                        <li><i class="fas fa-check"></i> Full Exterior & Interior</li>
+                        <li><i class="fas fa-check"></i> Eco-Friendly Products</li>
+                        <li><i class="fas fa-check"></i> Premium Drying & Wax</li>
+                        <li><i class="fas fa-check"></i> Interior Vacuuming</li>
+                        <li><i class="fas fa-check"></i> Tire Shine & Dashboard Polish</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary pricing-btn">Book Now</a>
+                </div>
+
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Premium</h3>
+                        <p class="pricing-detail">The complete package</p>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">199</span>
+                            <span class="price-period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Vehicle Types Covered</li>
+                        <li><i class="fas fa-check"></i> Full Detail & Deep Clean</li>
+                        <li><i class="fas fa-check"></i> Eco-Friendly Premium Products</li>
+                        <li><i class="fas fa-check"></i> Ceramic Coating Protection</li>
+                        <li><i class="fas fa-check"></i> Interior Deep Cleaning</li>
+                        <li><i class="fas fa-check"></i> Engine Bay Cleaning & All Extras</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-desc">Hear from our satisfied customers across residential, automotive, and commercial sectors.</p>
+            </div>
+
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="swiper testimonialSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Digi Wash completely transformed my car. It looks better than the day I bought it! The team was professional, punctual, and the attention to detail was incredible."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Rahul Sharma</h4>
+                                        <span>Car Owner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"We hired Digi Wash for our entire office building. Their team was efficient, thorough, and the results were outstanding. Highly recommended for corporate cleaning needs."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Priya Patel</h4>
+                                        <span>Business Owner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The house deep cleaning service was amazing. Every corner was spotless, and they used eco-friendly products which was important for my family. Will definitely book again!"</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Ananya Reddy</h4>
+                                        <span>Homeowner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Managing a 20-floor apartment complex, finding reliable cleaners was always a challenge until Digi Wash. They handle our entire building with professional ease."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Vikram Joshi</h4>
+                                        <span>Apartment Manager</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The pressure washing service for my home's exterior was incredible. It looks like a brand new house! The team was courteous and cleaned up everything after."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Arun Kumar</h4>
+                                        <span>Homeowner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Solar panel cleaning from Digi Wash boosted our energy output by 15%! Professional team with specialized equipment. Great ROI for any business with solar installations."</p>
+                                <div class="testimonial-author">
+                                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80" alt="Client" class="testimonial-avatar">
+                                    <div>
+                                        <h4>Neha Gupta</h4>
+                                        <span>Factory Owner</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CORPORATE SOLUTIONS ==================== -->
+    <section class="section corporate" id="corporate">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Corporate Solutions</span>
+                <h2 class="section-title">Enterprise-Grade Cleaning</h2>
+                <p class="section-desc">Tailored cleaning solutions for businesses of all sizes — from offices to industrial complexes.</p>
+            </div>
+
+            <div class="corporate-grid" data-aos="fade-up">
+                <div class="corporate-targets">
+                    <h3>We Serve</h3>
+                    <div class="corporate-tags">
+                        <span class="corporate-tag"><i class="fas fa-briefcase"></i> Offices</span>
+                        <span class="corporate-tag"><i class="fas fa-hotel"></i> Hotels</span>
+                        <span class="corporate-tag"><i class="fas fa-hospital"></i> Hospitals</span>
+                        <span class="corporate-tag"><i class="fas fa-school"></i> Schools</span>
+                        <span class="corporate-tag"><i class="fas fa-shopping-cart"></i> Shopping Complexes</span>
+                        <span class="corporate-tag"><i class="fas fa-industry"></i> Factories</span>
+                        <span class="corporate-tag"><i class="fas fa-building"></i> Large Commercial</span>
+                    </div>
+                    <div class="corporate-benefits">
+                        <div class="corporate-benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Customized cleaning schedules</span>
+                        </div>
+                        <div class="corporate-benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Dedicated account manager</span>
+                        </div>
+                        <div class="corporate-benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Insured & bonded staff</span>
+                        </div>
+                        <div class="corporate-benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Monthly performance reports</span>
+                        </div>
+                        <div class="corporate-benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Flexible contracts & pricing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="corporate-form">
+                    <h3>Request a Corporate Quote</h3>
+                    <form id="corporateForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Company Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Select Service Type</option>
+                                <option value="office">Office Cleaning</option>
+                                <option value="hotel">Hotel Cleaning</option>
+                                <option value="hospital">Hospital Cleaning</option>
+                                <option value="school">School Cleaning</option>
+                                <option value="commercial">Commercial Building</option>
+                                <option value="industrial">Industrial Cleaning</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="4" placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary corporate-submit">
+                            <i class="fas fa-paper-plane"></i> Send Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title">Our Work in Pictures</h2>
+                <p class="section-desc">A visual showcase of our premium cleaning services and transformations.</p>
+            </div>
+
+            <div class="gallery-grid" data-aos="fade-up">
+                <a href="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1200&q=80" data-lightbox="gallery" data-title="Luxury Car Wash - Complete Detailing">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80" alt="Luxury Car Wash" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Car Wash</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/bike-wash.jpg" data-lightbox="gallery" data-title="Professional Bike Wash">
+                    <div class="gallery-item">
+                        <img src="images/bike-wash.jpg" alt="Professional Bike Wash" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Bike Wash</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/pressure-wash.jpg" data-lightbox="gallery" data-title="Pressure Washing Service">
+                    <div class="gallery-item">
+                        <img src="images/pressure-wash.jpg" alt="Pressure Washing" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Pressure Washing</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/commercial-building.jpg" data-lightbox="gallery" data-title="Commercial Building Cleaning">
+                    <div class="gallery-item">
+                        <img src="images/commercial-building.jpg" alt="Commercial Building Cleaning" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Building Cleaning</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/industrial-cleaning.jpg" data-lightbox="gallery" data-title="Industrial Cleaning Services">
+                    <div class="gallery-item">
+                        <img src="images/industrial-cleaning.jpg" alt="Industrial Cleaning" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Industrial Cleaning</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/solar-panel.jpg" data-lightbox="gallery" data-title="Solar Panel Cleaning">
+                    <div class="gallery-item">
+                        <img src="images/solar-panel.jpg" alt="Solar Panel Cleaning" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Solar Panel Cleaning</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="images/water-tank.jpg" data-lightbox="gallery" data-title="Water Tank Cleaning">
+                    <div class="gallery-item">
+                        <img src="images/water-tank.jpg" alt="Water Tank Cleaning" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Water Tank Cleaning</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80" data-lightbox="gallery" data-title="House Pressure Washing">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="House Pressure Washing" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <i class="fas fa-search-plus"></i>
+                                <span>House Cleaning</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MOBILE APP ==================== -->
+    <section class="section app" id="app">
+        <div class="container">
+            <div class="app-wrapper" data-aos="fade-up">
+                <div class="app-content">
+                    <span class="section-tag">Coming Soon</span>
+                    <h2 class="section-title">Mobile App<br>Under Development</h2>
+                    <p class="section-desc">Our mobile app is currently in development. We'll notify you as soon as it's ready for download.</p>
+                    <div class="app-buttons">
+                        <a href="#" class="btn btn-primary app-btn" style="opacity: 0.5; cursor: not-allowed;">
+                            <i class="fab fa-google-play"></i>
+                            Coming Soon
+                        </a>
+                        <a href="#" class="btn btn-primary app-btn" style="opacity: 0.5; cursor: not-allowed;">
+                            <i class="fab fa-apple"></i>
+                            Coming Soon
+                        </a>
+                    </div>
+                </div>
+                <div class="app-visual">
+                    <div class="app-mockup">
+                        <div class="app-screen">
+                            <div class="app-screen-content">
+                                <div class="mockup-header">
+                                    <i class="fas fa-droplet"></i>
+                                    <span>Digi Wash</span>
+                                </div>
+                                <div class="mockup-body">
+                                    <div class="mockup-state">
+                                        <i class="fas fa-tools" style="font-size: 3rem; color: var(--primary); margin-bottom: 16px;"></i>
+                                        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem; text-align: center;">App is under development.<br>Stay tuned!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="app-mockup-shadow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Start Your Clean Journey</h2>
+                <p class="section-desc">Ready for a smarter clean? Fill out the form below and our team will get back to you within 24 hours.</p>
+            </div>
+
+            <div class="contact-grid" data-aos="fade-up">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Required</label>
+                                <select id="service">
+                                    <option value="" disabled selected>Select a service</option>
+                                    <option value="bike-wash">Bike Wash</option>
+                                    <option value="car-wash">Car Wash</option>
+                                    <option value="house-cleaning">House Cleaning</option>
+                                    <option value="pressure-washing">Pressure Washing</option>
+                                    <option value="commercial">Commercial Cleaning</option>
+                                    <option value="glass-cleaning">Glass Cleaning</option>
+                                    <option value="water-tank">Water Tank Cleaning</option>
+                                    <option value="solar-panel">Solar Panel Cleaning</option>
+                                    <option value="industrial">Industrial Cleaning</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location / Address</label>
+                            <input type="text" id="location" placeholder="Enter your address or location">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your cleaning needs..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary contact-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Visit Us</h4>
+                        <p>Near Kottar, Nagercoil,<br>Kanyakumari District, Tamil Nadu</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h4>Call Us</h4>
+                        <p>+91 9849308993</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Us</h4>
+                        <p>hello@digiwash.in<br>support@digiwash.in</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Working Hours</h4>
+                        <p>Mon - Sat: 7:00 AM - 8:00 PM<br>Sun: 9:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="contact-map" data-aos="fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31574.63462266972!2d77.4037806!3d8.187401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f0e1a2b3c4d5%3A0x1234567890abcdef!2sNagercoil%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Digi Wash Nagercoil Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-droplet"></i>
+                        <span>Digi<span class="text-primary">Wash</span></span>
+                    </a>
+                    <p class="footer-about">Digi Wash is a next-generation cleaning service company that combines technology, trained professionals, and eco-friendly operations to deliver premium cleaning solutions.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Bike Wash</a></li>
+                        <li><a href="#">Car Wash</a></li>
+                        <li><a href="#">House Cleaning</a></li>
+                        <li><a href="#">Pressure Washing</a></li>
+                        <li><a href="#">Glass Cleaning</a></li>
+                        <li><a href="#">Industrial Cleaning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Corporate</h4>
+                    <ul>
+                        <li><a href="#">Office Cleaning</a></li>
+                        <li><a href="#">Hotel Cleaning</a></li>
+                        <li><a href="#">Hospital Cleaning</a></li>
+                        <li><a href="#">School Cleaning</a></li>
+                        <li><a href="#">Commercial Buildings</a></li>
+                        <li><a href="#">Factory Cleaning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digi Wash. All Rights Reserved. Designed with <i class="fas fa-heart" style="color: #00AEEF;"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING BUTTONS ==================== -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/919849308993" target="_blank" class="float-btn whatsapp-btn" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919849308993" class="float-btn call-btn" aria-label="Call Now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
